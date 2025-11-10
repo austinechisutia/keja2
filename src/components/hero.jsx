@@ -38,13 +38,13 @@ export default function Landing() {
       <img
         src={landingImage}
         alt="Landing"
-        className="w-full h-screen object-cover rounded-lg"
+        className="w-full h-[50vh] lg:h-screen object-cover rounded-lg"
       />
       <div className="absolute inset-0 flex items-end justify-center md:justify-end px-4 md:px-0 pb-4 md:pb-0">
         <img
           src={studentImage}
           alt="Student"
-          className={`w-4/5 sm:w-3/4 md:w-3/5 lg:w-1/2 max-w-lg h-auto max-h-[100vh] object-contain transition-all duration-1000 ease-out ${
+          className={`w-full sm:w-1/2 h-auto max-h-full object-contain transition-all duration-1000 ease-out ${
             isVisible ? "translate-x-0 opacity-100" : "-translate-x-full opacity-0"
           }`}
         />
